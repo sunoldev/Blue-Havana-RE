@@ -1,5 +1,7 @@
 # Blue Havana Real Estate
 
+[![CI](https://github.com/sunoldev/Blue-Havana-RE/actions/workflows/ci.yml/badge.svg)](https://github.com/sunoldev/Blue-Havana-RE/actions/workflows/ci.yml)
+
 Plataforma web inmobiliaria para publicar y administrar propiedades y negocios, gestionar operaciones de venta y renta, y ofrecer contenido y reseñas.
 
 El repositorio contiene una aplicación Angular y una API FastAPI conectada a Supabase.
