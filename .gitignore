@@ -3,7 +3,11 @@
 venv/
 __pycache__/
 *.pyc
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
 
 # Angular / Node
 node_modules/
