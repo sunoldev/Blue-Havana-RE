@@ -1,27 +1,47 @@
-# Bhre
+# Blue Havana — Frontend
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.17.
+Aplicación web frontend de Blue Havana Real Estate, desarrollada con Angular 17. Consume la API del backend para presentar y administrar el contenido inmobiliario.
 
-## Development server
+## Requisitos
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- Node.js compatible con Angular CLI 17.
+- npm.
+- API backend accesible para las funciones que requieren datos.
 
-## Code scaffolding
+## Instalación y desarrollo
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+Desde este directorio:
 
-## Build
+```bash
+npm install
+npx ng serve
+```
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Abre http://localhost:4200. La aplicación recarga automáticamente al detectar cambios.
 
-## Running unit tests
+## Compilación
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+```bash
+npx ng build
+```
 
-## Running end-to-end tests
+Los artefactos de producción se generan en `dist/`.
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+## Pruebas
 
-## Further help
+```bash
+npx ng test
+```
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+Las pruebas end-to-end requieren configurar una herramienta compatible.
+
+## Configuración de API y seguridad
+
+Revisa los archivos de entorno para establecer la URL del backend. No incluyas claves privadas ni credenciales de servidor en el frontend: los valores compilados en Angular pueden ser inspeccionados por los usuarios.
+
+## Documentación relacionada
+
+- [Resumen del proyecto](../README.md)
+- [Documentación del backend](../Backend/README.md)
+
+Frontend de **Blue Havana Real Estate**.
